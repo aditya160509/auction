@@ -537,7 +537,6 @@ const App = () => {
               </aside>
 
               <section className="panel stage-panel">
-                <img className="stage-bg-image" src="/bg-squad.png" alt="Cinematic black hole texture" />
                 <div className="stage-header">
                   <p>Active Lot</p>
                   <h2>{currentPlayer ? currentPlayer.name : 'No Player On Stage'}</h2>

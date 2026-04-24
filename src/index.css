@@ -510,16 +510,6 @@ input {
   gap: 0.7rem;
 }
 
-.stage-bg-image {
-  position: absolute;
-  right: -6%;
-  top: -16%;
-  width: min(70%, 520px);
-  opacity: 0.2;
-  filter: saturate(1.08);
-  pointer-events: none;
-}
-
 .stage-header p {
   text-transform: uppercase;
   letter-spacing: 0.14em;

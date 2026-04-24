@@ -96,12 +96,6 @@
         "price": 82500000
       },
       {
-        "name": "Jitesh Sharma",
-        "role": "WK",
-        "points": 100,
-        "price": 90000000
-      },
-      {
         "name": "Josh Hazlewood",
         "role": "BOWL",
         "points": 98,
@@ -114,8 +108,8 @@
         "price": 5000000
       }
     ],
-    "budget": 151200000,
-    "points": 2158
+    "budget": 196200000,
+    "points": 2058
   },
   {
     "id": "3",
@@ -668,15 +662,9 @@
         "role": "BOWL",
         "points": 119,
         "price": 17500000
-      },
-      {
-        "name": "Manish Pandey",
-        "role": "BAT",
-        "points": 8,
-        "price": 27500000
       }
     ],
-    "budget": 116100000,
-    "points": 2061
+    "budget": 129850000,
+    "points": 2053
   }
 ]
