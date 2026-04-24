@@ -8,7 +8,7 @@ import playersData from './data/players.json';
 import initialTeamsData from './data/teams.json';
 
 const BASE_PRICE = 1500000;
-const STORAGE_KEY = 'auction_master_v6';
+const STORAGE_KEY = 'auction_master_v7';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -40,6 +40,24 @@ interface SoldRecord {
   price: number;
   stamp: number;
 }
+
+interface ReleaseEvent {
+  teamName: string;
+  playerName: string;
+}
+
+const RELEASE_EVENTS: ReleaseEvent[] = [
+  { teamName: 'OMEGIAN ‘ Darsh', playerName: 'Zakary Foulkes' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Kartik Sharma' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Kamindu Mendis' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Prashant Veer' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Auqib Nabi Dar' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Nicholas Pooran' },
+  { teamName: 'Royal CHAMPIONS Bengaluru', playerName: 'Vipraj Nigam' },
+  { teamName: 'Mumbai Malkans', playerName: 'Jasprit Bumrah' },
+  { teamName: 'Regal Competitors Blossom', playerName: 'Jitesh Sharma' },
+  { teamName: 'Premiumest team', playerName: 'Manish Pandey' },
+];
 
 const roleWeight: Record<string, number> = {
   Wicketkeeper: 1,
@@ -107,6 +125,45 @@ const sortPlayersByRoleAndName = (players: Player[]) =>
     return a.name.localeCompare(b.name);
   });
 
+const applyReleaseAdjustments = (
+  teams: Team[],
+  players: Player[],
+  history: SoldRecord[],
+  currentPlayer: Player | null,
+) => {
+  const nextTeams = teams.map((team) => ({ ...team, players: [...team.players] }));
+  const nextPlayers = [...players];
+
+  const soldNames = new Set(history.map((entry) => entry.player.name));
+  const queuedNames = new Set(nextPlayers.map((entry) => entry.name));
+  const liveName = currentPlayer?.name;
+
+  for (const release of RELEASE_EVENTS) {
+    const team = nextTeams.find((entry) => entry.name === release.teamName);
+    if (!team) continue;
+
+    const index = team.players.findIndex((player) => player.name === release.playerName);
+    if (index < 0) continue;
+
+    const released = team.players[index];
+    team.players.splice(index, 1);
+    team.budget = Math.round(team.budget + Math.round((released.price || 0) / 2));
+    team.points = Math.round(team.points - released.points);
+
+    if (!soldNames.has(released.name) && !queuedNames.has(released.name) && liveName !== released.name) {
+      nextPlayers.unshift({
+        ...normalizePlayer(released),
+        team: released.team || release.teamName,
+        basePrice: BASE_PRICE,
+        price: undefined,
+      });
+      queuedNames.add(released.name);
+    }
+  }
+
+  return { teams: nextTeams, players: nextPlayers };
+};
+
 const App = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [view, setView] = useState<View>('landing');
@@ -165,29 +222,38 @@ const App = () => {
       try {
         const parsed = JSON.parse(saved);
 
-        setPlayers((parsed.players || []).map((entry: Partial<Player>) => normalizePlayer(entry)));
-        setTeams(
-          (parsed.teams || []).map((entry: Team) => ({
-            ...entry,
-            budget: Math.round(entry.budget),
-            players: (entry.players || []).map((player) => normalizeTeamPlayer(player)),
-          })),
-        );
-        setHistory(
-          (parsed.history || []).map((entry: SoldRecord) => ({
-            ...entry,
-            player: normalizeTeamPlayer(entry.player),
-          })),
-        );
-        setCurrentPlayer(parsed.currentPlayer ? normalizePlayer(parsed.currentPlayer) : null);
+        const normalizedHistory = (parsed.history || []).map((entry: SoldRecord) => ({
+          ...entry,
+          player: normalizeTeamPlayer(entry.player),
+        }));
+        const normalizedCurrent = parsed.currentPlayer ? normalizePlayer(parsed.currentPlayer) : null;
+        const normalizedPlayers = (parsed.players || []).map((entry: Partial<Player>) => normalizePlayer(entry));
+        const normalizedTeams = (parsed.teams || []).map((entry: Team) => ({
+          ...entry,
+          budget: Math.round(entry.budget),
+          players: (entry.players || []).map((player) => normalizeTeamPlayer(player)),
+        }));
+
+        const adjusted = applyReleaseAdjustments(normalizedTeams, normalizedPlayers, normalizedHistory, normalizedCurrent);
+
+        setPlayers(adjusted.players);
+        setTeams(adjusted.teams);
+        setHistory(normalizedHistory);
+        setCurrentPlayer(normalizedCurrent);
         setCurrentBid(Number(parsed.currentBid || BASE_PRICE));
       } catch {
-        setPlayers(initializeAuctionPool());
-        setTeams(initializeTeams());
+        const pool = initializeAuctionPool();
+        const teams = initializeTeams();
+        const adjusted = applyReleaseAdjustments(teams, pool, [], null);
+        setPlayers(adjusted.players);
+        setTeams(adjusted.teams);
       }
     } else {
-      setPlayers(initializeAuctionPool());
-      setTeams(initializeTeams());
+      const pool = initializeAuctionPool();
+      const teams = initializeTeams();
+      const adjusted = applyReleaseAdjustments(teams, pool, [], null);
+      setPlayers(adjusted.players);
+      setTeams(adjusted.teams);
     }
 
     setDataReady(true);
