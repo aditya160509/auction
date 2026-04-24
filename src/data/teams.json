@@ -1,0 +1,682 @@
+[
+  {
+    "id": "1",
+    "name": "Csk",
+    "players": [
+      {
+        "name": "Sanju Samson",
+        "role": "WK",
+        "points": 440,
+        "price": 125000000
+      },
+      {
+        "name": "Bhuvneshwar Kumar",
+        "role": "BOWL",
+        "points": 269,
+        "price": 122500000
+      },
+      {
+        "name": "Mohammed Shami",
+        "role": "BOWL",
+        "points": 226,
+        "price": 70000000
+      },
+      {
+        "name": "Washington Sundar",
+        "role": "AR",
+        "points": 218,
+        "price": 90000000
+      },
+      {
+        "name": "Noor Ahmad",
+        "role": "BOWL",
+        "points": 198,
+        "price": 97500000
+      },
+      {
+        "name": "Shashank Singh",
+        "role": "AR",
+        "points": 158,
+        "price": 90000000
+      },
+      {
+        "name": "Dewald Brevis",
+        "role": "BAT",
+        "points": 139,
+        "price": 45000000
+      },
+      {
+        "name": "T Natarajan",
+        "role": "BOWL",
+        "points": 97,
+        "price": 52500000
+      }
+    ],
+    "budget": 162300000,
+    "points": 2144
+  },
+  {
+    "id": "2",
+    "name": "Regal Competitors Blossom",
+    "players": [
+      {
+        "name": "Abhishek Sharma",
+        "role": "AR",
+        "points": 460,
+        "price": 155000000
+      },
+      {
+        "name": "Mitchell Marsh",
+        "role": "AR",
+        "points": 298,
+        "price": 2500000
+      },
+      {
+        "name": "Tilak Varma",
+        "role": "BAT",
+        "points": 294,
+        "price": 122500000
+      },
+      {
+        "name": "Rishabh Pant",
+        "role": "WK",
+        "points": 235,
+        "price": 120000000
+      },
+      {
+        "name": "Rashid Khan",
+        "role": "AR",
+        "points": 198,
+        "price": 110000000
+      },
+      {
+        "name": "Marco Jansen",
+        "role": "AR",
+        "points": 156,
+        "price": 82500000
+      },
+      {
+        "name": "Jitesh Sharma",
+        "role": "WK",
+        "points": 100,
+        "price": 90000000
+      },
+      {
+        "name": "Josh Hazlewood",
+        "role": "BOWL",
+        "points": 98,
+        "price": 100000000
+      },
+      {
+        "name": "Matt Henry",
+        "role": "BOWL",
+        "points": 44,
+        "price": 5000000
+      }
+    ],
+    "budget": 151200000,
+    "points": 2158
+  },
+  {
+    "id": "3",
+    "name": "MI",
+    "players": [
+      {
+        "name": "Heinrich Klaasen",
+        "role": "WK",
+        "points": 470,
+        "price": 80000000
+      },
+      {
+        "name": "Philip Salt",
+        "role": "WK",
+        "points": 318,
+        "price": 82500000
+      },
+      {
+        "name": "Ryan Rickelton",
+        "role": "WK",
+        "points": 200,
+        "price": 40000000
+      },
+      {
+        "name": "Hardik Pandya",
+        "role": "AR",
+        "points": 184,
+        "price": 210000000
+      },
+      {
+        "name": "Rovman Powell",
+        "role": "BAT",
+        "points": 175,
+        "price": 7500000
+      },
+      {
+        "name": "Mitchell Santner",
+        "role": "AR",
+        "points": 170,
+        "price": 117500000
+      },
+      {
+        "name": "Ramandeep Singh",
+        "role": "AR",
+        "points": 144,
+        "price": 5000000
+      },
+      {
+        "name": "Sherfane Rutherford",
+        "role": "AR",
+        "points": 139,
+        "price": 27500000
+      },
+      {
+        "name": "Kuldeep Yadav",
+        "role": "BOWL",
+        "points": 110,
+        "price": 107500000
+      },
+      {
+        "name": "Finn Allen",
+        "role": "BAT",
+        "points": 105,
+        "price": 122500000
+      }
+    ],
+    "budget": 107300000,
+    "points": 2306
+  },
+  {
+    "id": "4",
+    "name": "Dev's XV",
+    "players": [
+      {
+        "name": "Jos Buttler",
+        "role": "WK",
+        "points": 369,
+        "price": 82500000
+      },
+      {
+        "name": "Cooper Connolly",
+        "role": "AR",
+        "points": 324,
+        "price": 17500000
+      },
+      {
+        "name": "Tristan Stubbs",
+        "role": "WK",
+        "points": 282,
+        "price": 20000000
+      },
+      {
+        "name": "Devdutt Padikkal",
+        "role": "BAT",
+        "points": 272,
+        "price": 62500000
+      },
+      {
+        "name": "Ravi Bishnoi",
+        "role": "BOWL",
+        "points": 248,
+        "price": 75000000
+      },
+      {
+        "name": "Pathum Nissanka",
+        "role": "BAT",
+        "points": 197,
+        "price": 10000000
+      },
+      {
+        "name": "Rohit Sharma",
+        "role": "BAT",
+        "points": 188,
+        "price": 252500000
+      },
+      {
+        "name": "Akeal Hosein",
+        "role": "BOWL",
+        "points": 165,
+        "price": 2500000
+      },
+      {
+        "name": "Ruturaj Gaikwad",
+        "role": "BAT",
+        "points": 151,
+        "price": 92500000
+      },
+      {
+        "name": "Jacob Duffy",
+        "role": "BOWL",
+        "points": 131,
+        "price": 10000000
+      },
+      {
+        "name": "Aniket Verma",
+        "role": "BAT",
+        "points": 119,
+        "price": 32500000
+      },
+      {
+        "name": "Will Jacks",
+        "role": "AR",
+        "points": 0,
+        "price": 110000000
+      },
+      {
+        "name": "Jason Holder",
+        "role": "AR",
+        "points": 0,
+        "price": 100000000
+      }
+    ],
+    "budget": 108699999.99999999,
+    "points": 2446
+  },
+  {
+    "id": "5",
+    "name": "Mumbai Malkans",
+    "players": [
+      {
+        "name": "Ishan Kishan",
+        "role": "WK",
+        "points": 352,
+        "price": 160000000
+      },
+      {
+        "name": "Yashasvi Jaiswal",
+        "role": "BAT",
+        "points": 352,
+        "price": 152500000
+      },
+      {
+        "name": "Naman Dhir",
+        "role": "BAT",
+        "points": 245,
+        "price": 27500000
+      },
+      {
+        "name": "Sunil Narine",
+        "role": "AR",
+        "points": 235,
+        "price": 77500000
+      },
+      {
+        "name": "Shivam Dube",
+        "role": "AR",
+        "points": 206,
+        "price": 87500000
+      },
+      {
+        "name": "Nandre Burger",
+        "role": "BOWL",
+        "points": 201,
+        "price": 2500000
+      },
+      {
+        "name": "Lungi Ngidi",
+        "role": "BOWL",
+        "points": 167,
+        "price": 2500000
+      },
+      {
+        "name": "Donovan Ferreira",
+        "role": "WK",
+        "points": 152,
+        "price": 2500000
+      },
+      {
+        "name": "Ashwani Kumar",
+        "role": "BOWL",
+        "points": 144,
+        "price": 12500000
+      },
+      {
+        "name": "Suyash Sharma",
+        "role": "BOWL",
+        "points": 103,
+        "price": 15000000
+      }
+    ],
+    "budget": 229950000,
+    "points": 2157
+  },
+  {
+    "id": "6",
+    "name": "OMEGIAN ‘ Darsh",
+    "players": [
+      {
+        "name": "Vaibhav Sooryavanshi",
+        "role": "BAT",
+        "points": 368,
+        "price": 212500000
+      },
+      {
+        "name": "Jofra Archer",
+        "role": "BOWL",
+        "points": 332,
+        "price": 97500000
+      },
+      {
+        "name": "Priyansh Arya",
+        "role": "BAT",
+        "points": 307,
+        "price": 87500000
+      },
+      {
+        "name": "Cameron Green",
+        "role": "AR",
+        "points": 247,
+        "price": 105000000
+      },
+      {
+        "name": "Shimron Hetmyer",
+        "role": "BAT",
+        "points": 118,
+        "price": 120000000
+      },
+      {
+        "name": "Tushar Deshpande",
+        "role": "BOWL",
+        "points": 104,
+        "price": 30000000
+      },
+      {
+        "name": "Digvesh Singh Rathi",
+        "role": "BOWL",
+        "points": 101,
+        "price": 35000000
+      },
+      {
+        "name": "Tim Seifert",
+        "role": "WK",
+        "points": 31,
+        "price": 87500000
+      },
+      {
+        "name": "Lhuan-dre Pretorius",
+        "role": "WK",
+        "points": -8,
+        "price": 17500000
+      }
+    ],
+    "budget": 136150000,
+    "points": 1608
+  },
+  {
+    "id": "7",
+    "name": "RR",
+    "players": [
+      {
+        "name": "Ravindra Jadeja",
+        "role": "AR",
+        "points": 311,
+        "price": 87500000
+      },
+      {
+        "name": "Tim David",
+        "role": "BAT",
+        "points": 256,
+        "price": 45000000
+      },
+      {
+        "name": "Aiden Markram",
+        "role": "BAT",
+        "points": 240,
+        "price": 97500000
+      },
+      {
+        "name": "Mohammed Siraj",
+        "role": "BOWL",
+        "points": 189,
+        "price": 90000000
+      },
+      {
+        "name": "Riyan Parag",
+        "role": "AR",
+        "points": 175,
+        "price": 62500000
+      },
+      {
+        "name": "David Miller",
+        "role": "BAT",
+        "points": 154,
+        "price": 42500000
+      },
+      {
+        "name": "Romario Shepherd",
+        "role": "AR",
+        "points": 99,
+        "price": 102500000
+      },
+      {
+        "name": "Marcus Stoinis",
+        "role": "AR",
+        "points": 76,
+        "price": 62500000
+      },
+      {
+        "name": "Ashutosh Sharma",
+        "role": "AR",
+        "points": 48,
+        "price": 52500000
+      },
+      {
+        "name": "Liam Livingstone",
+        "role": "AR",
+        "points": 41,
+        "price": 52500000
+      },
+      {
+        "name": "Venkatesh Iyer",
+        "role": "AR",
+        "points": 40,
+        "price": 15000000
+      },
+      {
+        "name": "Jacob Bethell",
+        "role": "AR",
+        "points": 8,
+        "price": 62500000
+      },
+      {
+        "name": "Josh Inglis",
+        "role": "WK",
+        "points": 0,
+        "price": 95000000
+      },
+      {
+        "name": "Harnoor Singh",
+        "role": "BAT",
+        "points": 0,
+        "price": 10000000
+      }
+    ],
+    "budget": 106199999.99999999,
+    "points": 1629
+  },
+  {
+    "id": "8",
+    "name": "Mumbai city fc",
+    "players": [
+      {
+        "name": "Dhruv Jurel",
+        "role": "WK",
+        "points": 334,
+        "price": 57500000
+      },
+      {
+        "name": "Nitish Kumar Reddy",
+        "role": "AR",
+        "points": 316,
+        "price": 70000000
+      },
+      {
+        "name": "Kagiso Rabada",
+        "role": "BOWL",
+        "points": 299,
+        "price": 57500000
+      },
+      {
+        "name": "Prasidh Krishna",
+        "role": "BOWL",
+        "points": 281,
+        "price": 97500000
+      },
+      {
+        "name": "Travis Head",
+        "role": "BAT",
+        "points": 240,
+        "price": 150000000
+      },
+      {
+        "name": "Suryakumar Yadav",
+        "role": "BAT",
+        "points": 215,
+        "price": 205000000
+      },
+      {
+        "name": "Yuzvendra Chahal",
+        "role": "BOWL",
+        "points": 97,
+        "price": 122500000
+      },
+      {
+        "name": "Shreyas Gopal",
+        "role": "BOWL",
+        "points": 0,
+        "price": 2500000
+      }
+    ],
+    "budget": 161000000,
+    "points": 1859
+  },
+  {
+    "id": "9",
+    "name": "Royal CHAMPIONS Bengaluru",
+    "players": [
+      {
+        "name": "Virat Kohli",
+        "role": "BAT",
+        "points": 369,
+        "price": 337500000
+      },
+      {
+        "name": "KL Rahul",
+        "role": "WK",
+        "points": 293,
+        "price": 137500000
+      },
+      {
+        "name": "Angkrish Raghuvanshi",
+        "role": "BAT",
+        "points": 284,
+        "price": 2500000
+      },
+      {
+        "name": "Sarfaraz Khan",
+        "role": "BAT",
+        "points": 262,
+        "price": 2500000
+      },
+      {
+        "name": "Axar Patel",
+        "role": "AR",
+        "points": 173,
+        "price": 167500000
+      },
+      {
+        "name": "Arshdeep Singh",
+        "role": "BOWL",
+        "points": 151,
+        "price": 95000000
+      },
+      {
+        "name": "Mukesh Kumar",
+        "role": "BOWL",
+        "points": 140,
+        "price": 2500000
+      },
+      {
+        "name": "Ashok Sharma",
+        "role": "BOWL",
+        "points": 131,
+        "price": 2500000
+      },
+      {
+        "name": "Pat Cummins",
+        "role": "BOWL",
+        "points": 0,
+        "price": 2500000
+      }
+    ],
+    "budget": 162500000,
+    "points": 1753
+  },
+  {
+    "id": "10",
+    "name": "Premiumest team",
+    "players": [
+      {
+        "name": "Shubman Gill",
+        "role": "BAT",
+        "points": 394,
+        "price": 150000000
+      },
+      {
+        "name": "Rajat Patidar",
+        "role": "BAT",
+        "points": 376,
+        "price": 132500000
+      },
+      {
+        "name": "Shreyas Iyer",
+        "role": "BAT",
+        "points": 312,
+        "price": 160000000
+      },
+      {
+        "name": "Krunal Pandya",
+        "role": "AR",
+        "points": 204,
+        "price": 130000000
+      },
+      {
+        "name": "Sai Sudharsan",
+        "role": "BAT",
+        "points": 188,
+        "price": 125000000
+      },
+      {
+        "name": "Ayush Badoni",
+        "role": "AR",
+        "points": 182,
+        "price": 15000000
+      },
+      {
+        "name": "Vijaykumar Vyshak",
+        "role": "BOWL",
+        "points": 137,
+        "price": 20000000
+      },
+      {
+        "name": "Avesh Khan",
+        "role": "BOWL",
+        "points": 136,
+        "price": 25000000
+      },
+      {
+        "name": "Sandeep Sharma",
+        "role": "BOWL",
+        "points": 119,
+        "price": 17500000
+      },
+      {
+        "name": "Manish Pandey",
+        "role": "BAT",
+        "points": 8,
+        "price": 27500000
+      }
+    ],
+    "budget": 116100000,
+    "points": 2061
+  }
+]

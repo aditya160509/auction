@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "1",
+    "initials": "AR",
+    "name": "Ajinkya Rahane",
+    "role": "Batsman",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 191
+  },
+  {
+    "id": "2",
+    "initials": "AG",
+    "name": "AM Ghazanfar",
+    "role": "Bowler",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "3",
+    "initials": "AK",
+    "name": "Anshul Kamboj",
+    "role": "All-Rounder",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "4",
+    "initials": "AR",
+    "name": "Anukul Roy",
+    "role": "All-Rounder",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "5",
+    "initials": "PY",
+    "name": "Prince Yadav",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "6",
+    "initials": "VC",
+    "name": "Varun Chakaravarthy",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 130
+  },
+  {
+    "id": "7",
+    "initials": "XB",
+    "name": "Xavier Bartlett",
+    "role": "Bowler",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "8",
+    "initials": "EM",
+    "name": "Eshan Malinga",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "9",
+    "initials": "GP",
+    "name": "Glenn Phillips",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "10",
+    "initials": "GS",
+    "name": "Gurjapneet Singh",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "11",
+    "initials": "JO",
+    "name": "Jamie Overton",
+    "role": "All-Rounder",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "12",
+    "initials": "KT",
+    "name": "Kartik Tyagi",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "13",
+    "initials": "MS",
+    "name": "Mitchell Starc",
+    "role": "Bowler",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "14",
+    "initials": "NW",
+    "name": "Nehal Wadhera",
+    "role": "Batsman",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "15",
+    "initials": "PS",
+    "name": "Prabhsimran Singh",
+    "role": "Wicketkeeper",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "16",
+    "initials": "PH",
+    "name": "Praful Hinge",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "17",
+    "initials": "QD",
+    "name": "Quinton de Kock",
+    "role": "Wicketkeeper",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 201
+  },
+  {
+    "id": "18",
+    "initials": "RT",
+    "name": "Rahul Tewatia",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 77
+  },
+  {
+    "id": "19",
+    "initials": "RS",
+    "name": "Rinku Singh",
+    "role": "Batsman",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 205
+  },
+  {
+    "id": "20",
+    "initials": "SH",
+    "name": "Sakib Hussain",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "21",
+    "initials": "SR",
+    "name": "Sameer Rizvi",
+    "role": "Batsman",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "22",
+    "initials": "ST",
+    "name": "Shardul Thakur",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "23",
+    "initials": "AS",
+    "name": "Abdul Samad",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "24",
+    "initials": "AS",
+    "name": "Abhinandan Singh",
+    "role": "Bowler",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "25",
+    "initials": "AP",
+    "name": "Abishek Porel",
+    "role": "Wicketkeeper",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "26",
+    "initials": "AM",
+    "name": "Adam Milne",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "27",
+    "initials": "AJ",
+    "name": "Ajay Jadav Mandal",
+    "role": "All-Rounder",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "28",
+    "initials": "AD",
+    "name": "Akash Deep",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "29",
+    "initials": "AM",
+    "name": "Akash Maharaj Singh",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "30",
+    "initials": "AR",
+    "name": "Akshat Raghuwanshi",
+    "role": "Batsman",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "31",
+    "initials": "AR",
+    "name": "Aman Rao Perala",
+    "role": "Batsman",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "32",
+    "initials": "AK",
+    "name": "Amit Kumar",
+    "role": "Batsman",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "33",
+    "initials": "AN",
+    "name": "Anrich Nortje",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "34",
+    "initials": "AR",
+    "name": "Anuj Rawat",
+    "role": "Wicketkeeper",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "35",
+    "initials": "AT",
+    "name": "Arjun Tendulkar",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "36",
+    "initials": "AK",
+    "name": "Arshad Khan",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "37",
+    "initials": "AK",
+    "name": "Arshin Kulkarni",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "38",
+    "initials": "AA",
+    "name": "Atharva Ankolekar",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "39",
+    "initials": "AM",
+    "name": "Ayush Mhatre",
+    "role": "Batsman",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 275
+  },
+  {
+    "id": "40",
+    "initials": "AO",
+    "name": "Azmatullah Omarzai",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "41",
+    "initials": "BD",
+    "name": "Ben Duckett",
+    "role": "Batsman",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "42",
+    "initials": "BD",
+    "name": "Ben Dwarshuis",
+    "role": "Bowler",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "43",
+    "initials": "BM",
+    "name": "Blessing Muzarabani",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "44",
+    "initials": "BS",
+    "name": "Brijesh Sharma",
+    "role": "Batsman",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "45",
+    "initials": "BC",
+    "name": "Brydon Carse",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "46",
+    "initials": "CE",
+    "name": "Connor Esterhuizen",
+    "role": "Wicketkeeper",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "47",
+    "initials": "CB",
+    "name": "Corbin Bosch",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 38
+  },
+  {
+    "id": "48",
+    "initials": "DK",
+    "name": "Daksh Kamra",
+    "role": "Batsman",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "49",
+    "initials": "DM",
+    "name": "Danish Malewar",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "50",
+    "initials": "DS",
+    "name": "Dasun Shanaka",
+    "role": "All-Rounder",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "51",
+    "initials": "DP",
+    "name": "David Payne",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "52",
+    "initials": "DC",
+    "name": "Deepak Chahar",
+    "role": "Bowler",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 34
+  },
+  {
+    "id": "53",
+    "initials": "DM",
+    "name": "Dilshan Madushanka",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "54",
+    "initials": "DC",
+    "name": "Dushmantha Chameera",
+    "role": "Bowler",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "55",
+    "initials": "GL",
+    "name": "George Linde",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "56",
+    "initials": "GC",
+    "name": "Gerald Coetzee",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "57",
+    "initials": "GB",
+    "name": "Gurnoor Brar",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "58",
+    "initials": "HB",
+    "name": "Harpreet Brar",
+    "role": "Bowler",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "59",
+    "initials": "HD",
+    "name": "Harsh Dubey",
+    "role": "All-Rounder",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "60",
+    "initials": "HP",
+    "name": "Harshal Patel",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 1
+  },
+  {
+    "id": "61",
+    "initials": "HR",
+    "name": "Harshit Rana",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "62",
+    "initials": "HS",
+    "name": "Himmat Singh",
+    "role": "Batsman",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "63",
+    "initials": "IS",
+    "name": "Ishant Sharma",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "64",
+    "initials": "JE",
+    "name": "Jack Edwards",
+    "role": "Batsman",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "65",
+    "initials": "JY",
+    "name": "Jayant Yadav",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "66",
+    "initials": "JU",
+    "name": "Jaydev Unadkat",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "67",
+    "initials": "JC",
+    "name": "Jordan Cox",
+    "role": "Wicketkeeper",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "68",
+    "initials": "KC",
+    "name": "Kanishk Chouhan",
+    "role": "Batsman",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "69",
+    "initials": "KN",
+    "name": "Karun Nair",
+    "role": "Batsman",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "70",
+    "initials": "KA",
+    "name": "Khaleel Ahmed",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 68
+  },
+  {
+    "id": "71",
+    "initials": "KF",
+    "name": "Krains Fuletra",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "72",
+    "initials": "KB",
+    "name": "Krish Bhagat",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "73",
+    "initials": "KS",
+    "name": "Kuldeep Sen",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "74",
+    "initials": "KK",
+    "name": "Kulwant Khejroliya",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "75",
+    "initials": "KK",
+    "name": "Kumar Kushagra",
+    "role": "Wicketkeeper",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "76",
+    "initials": "KM",
+    "name": "Kwena Maphaka",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "77",
+    "initials": "KJ",
+    "name": "Kyle Jamieson",
+    "role": "Bowler",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "78",
+    "initials": "LF",
+    "name": "Lockie Ferguson",
+    "role": "Bowler",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "79",
+    "initials": "LW",
+    "name": "Luke Wood",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "80",
+    "initials": "MT",
+    "name": "Madhav Tiwari",
+    "role": "All-Rounder",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "81",
+    "initials": "MS",
+    "name": "Manav Suthar",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "82",
+    "initials": "MY",
+    "name": "Mangesh Yadav",
+    "role": "All-Rounder",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "83",
+    "initials": "MS",
+    "name": "Manimaran Siddharth",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "84",
+    "initials": "MP",
+    "name": "Matheesha Pathirana",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "85",
+    "initials": "MB",
+    "name": "Matthew Breetzke",
+    "role": "Wicketkeeper",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "86",
+    "initials": "MS",
+    "name": "Matthew Short",
+    "role": "Batsman",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "87",
+    "initials": "MM",
+    "name": "Mayank Markande",
+    "role": "Bowler",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "88",
+    "initials": "MR",
+    "name": "Mayank Rawat",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "89",
+    "initials": "MY",
+    "name": "Mayank Yadav",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 5
+  },
+  {
+    "id": "90",
+    "initials": "MO",
+    "name": "Mitchell Owen",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "91",
+    "initials": "MS",
+    "name": "Mohammed Salahuddin Izhar",
+    "role": "Batsman",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "92",
+    "initials": "MK",
+    "name": "Mohsin Khan",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "93",
+    "initials": "MD",
+    "name": "MS Dhoni",
+    "role": "Wicketkeeper",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "94",
+    "initials": "MC",
+    "name": "Mukesh Choudhary",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "95",
+    "initials": "MC",
+    "name": "Mukul Choudhary",
+    "role": "Wicketkeeper",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "96",
+    "initials": "MK",
+    "name": "Musheer Khan",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "97",
+    "initials": "NT",
+    "name": "Naman Tiwari",
+    "role": "Bowler",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "98",
+    "initials": "NE",
+    "name": "Nathan Ellis",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "99",
+    "initials": "NS",
+    "name": "Navdeep Saini",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "100",
+    "initials": "NS",
+    "name": "Nishant Sindhu",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "101",
+    "initials": "NR",
+    "name": "Nitish Rana",
+    "role": "Batsman",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "102",
+    "initials": "NT",
+    "name": "Nuwan Thushara",
+    "role": "Bowler",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "103",
+    "initials": "OT",
+    "name": "Onkar Tukaram Tarmale",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "104",
+    "initials": "PS",
+    "name": "Prashant Solanki",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "105",
+    "initials": "PD",
+    "name": "Praveen Dubey",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "106",
+    "initials": "PR",
+    "name": "Prithvi Raj Yarra",
+    "role": "Bowler",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "107",
+    "initials": "PA",
+    "name": "Pyla Avinash",
+    "role": "Batsman",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "108",
+    "initials": "RR",
+    "name": "Rachin Ravindra",
+    "role": "All-Rounder",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "109",
+    "initials": "RS",
+    "name": "Raghu Sharma",
+    "role": "Bowler",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "110",
+    "initials": "RC",
+    "name": "Rahul Chahar",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 7
+  },
+  {
+    "id": "111",
+    "initials": "RT",
+    "name": "Rahul Tripathi",
+    "role": "Batsman",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "112",
+    "initials": "RB",
+    "name": "Raj Bawa",
+    "role": "All-Rounder",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "113",
+    "initials": "RG",
+    "name": "Ramakrishna Ghosh",
+    "role": "All-Rounder",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "114",
+    "initials": "RS",
+    "name": "Rasikh Salam Dar",
+    "role": "Bowler",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "115",
+    "initials": "RS",
+    "name": "Ravi Singh",
+    "role": "Wicketkeeper",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "116",
+    "initials": "RS",
+    "name": "Ravisrinivasan Sai Kishore",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "117",
+    "initials": "RM",
+    "name": "Robin Minz",
+    "role": "Wicketkeeper",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "118",
+    "initials": "SP",
+    "name": "Sahil Parakh",
+    "role": "Batsman",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "119",
+    "initials": "SA",
+    "name": "Salil Arora",
+    "role": "Wicketkeeper",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "120",
+    "initials": "SC",
+    "name": "Sam Curran",
+    "role": "All-Rounder",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "121",
+    "initials": "SR",
+    "name": "Sarthak Ranjan",
+    "role": "Batsman",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "122",
+    "initials": "SD",
+    "name": "Satvik Deswal",
+    "role": "All-Rounder",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "123",
+    "initials": "SD",
+    "name": "Saurabh Dubey",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "124",
+    "initials": "SA",
+    "name": "Shahbaz Ahmed",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "125",
+    "initials": "SK",
+    "name": "Shahrukh Khan",
+    "role": "All-Rounder",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 57
+  },
+  {
+    "id": "126",
+    "initials": "SM",
+    "name": "Shivam Mavi",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "127",
+    "initials": "SK",
+    "name": "Shivang Kumar",
+    "role": "All-Rounder",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "128",
+    "initials": "SD",
+    "name": "Shubham Dubey",
+    "role": "Batsman",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "129",
+    "initials": "SR",
+    "name": "Smaran Ravichandran",
+    "role": "Batsman",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "130",
+    "initials": "SJ",
+    "name": "Spencer Johnson",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "131",
+    "initials": "SJ",
+    "name": "Spencer Johnson",
+    "role": "Bowler",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "132",
+    "initials": "SS",
+    "name": "Suryansh Shedge",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "133",
+    "initials": "SM",
+    "name": "Sushant Mishra",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "134",
+    "initials": "SS",
+    "name": "Swapnil Singh",
+    "role": "All-Rounder",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "135",
+    "initials": "TD",
+    "name": "Tejasvi Dahiya",
+    "role": "Wicketkeeper",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "136",
+    "initials": "TB",
+    "name": "Tom Banton",
+    "role": "Wicketkeeper",
+    "team": "Gujarat",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "137",
+    "initials": "TB",
+    "name": "Trent Boult",
+    "role": "Bowler",
+    "team": "Mumbai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 1
+  },
+  {
+    "id": "138",
+    "initials": "TV",
+    "name": "Tripurana Vijay",
+    "role": "All-Rounder",
+    "team": "Delhi",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "139",
+    "initials": "UM",
+    "name": "Umran Malik",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "140",
+    "initials": "UP",
+    "name": "Urvil Patel",
+    "role": "Wicketkeeper",
+    "team": "Chennai",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "141",
+    "initials": "VA",
+    "name": "Vaibhav Arora",
+    "role": "Bowler",
+    "team": "Kolkata",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "142",
+    "initials": "VO",
+    "name": "Vicky Ostwal",
+    "role": "Bowler",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "143",
+    "initials": "VP",
+    "name": "Vignesh Puthur",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "144",
+    "initials": "VM",
+    "name": "Vihaan Malhotra",
+    "role": "Batsman",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "145",
+    "initials": "VN",
+    "name": "Vishal Nishad",
+    "role": "All-Rounder",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "146",
+    "initials": "VV",
+    "name": "Vishnu Vinod",
+    "role": "Wicketkeeper",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "147",
+    "initials": "WH",
+    "name": "Wanindu Hasaranga",
+    "role": "All-Rounder",
+    "team": "Lucknow",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "148",
+    "initials": "YD",
+    "name": "Yash Dayal",
+    "role": "Bowler",
+    "team": "Bengaluru",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "149",
+    "initials": "YR",
+    "name": "Yash Raj Punja",
+    "role": "Batsman",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "150",
+    "initials": "YT",
+    "name": "Yash Thakur",
+    "role": "Bowler",
+    "team": "Punjab",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "151",
+    "initials": "YS",
+    "name": "Yudhvir Singh Charak",
+    "role": "Bowler",
+    "team": "Rajasthan",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  },
+  {
+    "id": "152",
+    "initials": "ZA",
+    "name": "Zeeshan Ansari",
+    "role": "Bowler",
+    "team": "Hyderabad",
+    "basePrice": 2500000,
+    "status": "Available",
+    "points": 0
+  }
+]
